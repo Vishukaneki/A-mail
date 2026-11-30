@@ -1,0 +1,10 @@
+Subject: Re: {{originalSubject}}
+
+Hi {{firstName}},
+
+Just gently bumping this in case it got buried in your inbox. I'm still very excited about the {{role}} opening at {{company}} ({{jobUrl}}) and would love a quick referral if you have a minute.
+
+Totally understand if things are hectic — thanks either way!
+
+Best,
+{{myName}}

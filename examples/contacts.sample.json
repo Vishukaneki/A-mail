@@ -1,0 +1,22 @@
+[
+  {
+    "company": "Stripe",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@stripe.com",
+    "role": "Backend Software Engineer",
+    "jobUrl": "https://stripe.com/jobs/listing/12345",
+    "note": "Loved your engineering post on idempotent payment APIs and ledger reliability.",
+    "contactTitle": "Senior Software Engineer",
+    "timezone": "America/Los_Angeles",
+    "template": "referral-default"
+  },
+  {
+    "company": "Datadog",
+    "name": "Alex Chen",
+    "email": "alex.chen@datadoghq.com",
+    "role": "Software Engineer - Distributed Systems",
+    "jobUrl": "https://careers.datadoghq.com/detail/67890",
+    "note": "Saw your talk on high-throughput metrics ingestion pipelines at scale.",
+    "timezone": "America/New_York"
+  }
+]

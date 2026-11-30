@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+config.json
+data/
+backups/
+contacts/
+*.db
+*.db-shm
+*.db-wal
+.DS_Store

@@ -1,0 +1,18 @@
+Subject: Quick referral question — {{role}} at {{company}}
+
+Hi {{firstName}},
+
+I hope you're doing well! I'm reaching out because I'm applying for the {{role}} role at {{company}} ({{jobUrl}}).
+
+{{note}}
+
+{{#if summaryLine}}{{summaryLine}} {{/if}}I'd really appreciate a referral if you think my background could be a fit.
+{{#if resumeUrl}}Resume: {{resumeUrl}}
+{{/if}}{{#if myLinkedIn}}LinkedIn: {{myLinkedIn}}
+{{/if}}{{#if myGithub}}GitHub: {{myGithub}}
+{{/if}}
+
+No worries at all if you're busy — thank you for your time!
+
+Best,
+{{myName}}

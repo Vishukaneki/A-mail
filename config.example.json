@@ -1,0 +1,33 @@
+{
+  "sender": {
+    "myName": "Your Name",
+    "myRole": "Software Engineer",
+    "myLinkedIn": "https://linkedin.com/in/yourname",
+    "myGithub": "https://github.com/yourname",
+    "myPortfolio": "https://yourname.dev",
+    "resumeUrl": "https://yourname.dev/resume.pdf",
+    "resumeAttachmentPath": null,
+    "summaryLine": "I have experience building backend systems in TypeScript, Node.js, and distributed services."
+  },
+  "limits": {
+    "dailyMax": 12,
+    "minDelaySeconds": 120,
+    "maxDelaySeconds": 360,
+    "maxActivePerCompany": 2,
+    "companyCooldownDays": 7,
+    "dailyCapTimezone": "Asia/Kolkata"
+  },
+  "window": {
+    "defaultRecipientTimezone": "America/New_York",
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    "startHour": 7,
+    "endHour": 11
+  },
+  "followups": {
+    "maxSteps": 1,
+    "step1DelayBusinessDays": 4,
+    "step2DelayBusinessDays": 6,
+    "oooSnoozeDays": 5,
+    "syncLookbackDays": 7
+  }
+}

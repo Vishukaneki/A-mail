@@ -1,0 +1,8 @@
+Subject: Re: {{originalSubject}}
+
+Hi {{firstName}},
+
+One last quick note on the {{role}} role at {{company}} ({{jobUrl}}) before I wrap up my outreach. If you're open to submitting a referral, I'd really appreciate it — and if now isn't a good time, no worries at all.
+
+Thanks again,
+{{myName}}
